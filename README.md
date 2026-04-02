@@ -14,7 +14,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Data+Engineer+%F0%9F%9A%80;Data+Analyst+%F0%9F%93%8A;Azure+Databricks+%7C+PySpark+%7C+Delta+Lake;Turning+Raw+Data+into+Real+Insights+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
-<br/>
 
 <!-- ── PROFILE VIEWS + FOLLOWERS ─────────────────────────────── -->
 
@@ -102,11 +101,7 @@ yukta = {
 
 <div align="center">
 
-<img src="https://github-readme-stats-eight-rho-87.vercel.app/api?username=yuktabarad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=cdd6f4&rank_icon=github" height="165" alt="GitHub Stats"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats-eight-rho-87.vercel.app/api/top-langs/?username=yuktabarad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&text_color=cdd6f4&langs_count=6" height="165" alt="Top Languages"/>
 
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuktabarad&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=ff6b6b&currStreakLabel=00b4d8" alt="GitHub Streak" />
 
