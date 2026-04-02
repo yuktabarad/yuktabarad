@@ -10,7 +10,7 @@
 
 <!-- ── TYPING ANIMATION ──────────────────────────────────────── -->
 
-<a href="https://github.com/Yukta2002">
+<a href="https://github.com/yuktabarad">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Data+Engineer+%F0%9F%9A%80;Data+Analyst+%F0%9F%93%8A;Azure+Databricks+%7C+PySpark+%7C+Delta+Lake;Turning+Raw+Data+into+Real+Insights+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
@@ -18,10 +18,10 @@
 
 <!-- ── PROFILE VIEWS + FOLLOWERS ─────────────────────────────── -->
 
-<img src="https://komarev.com/ghpvc/?username=Yukta2002&style=flat-square&color=0077b6&label=Profile+Views" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=yuktabarad&style=flat-square&color=0077b6&label=Profile+Views" alt="Profile Views"/>
 &nbsp;
-<a href="https://github.com/Yukta2002?tab=followers">
-  <img src="https://img.shields.io/github/followers/Yukta2002?label=Followers&style=flat-square&color=0077b6" alt="Followers"/>
+<a href="https://github.com/yuktabarad?tab=followers">
+  <img src="https://img.shields.io/github/followers/yuktabarad?label=Followers&style=flat-square&color=0077b6" alt="Followers"/>
 </a>
 
 </div>
@@ -102,13 +102,13 @@ yukta = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Yukta2002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=cdd6f4&rank_icon=github" height="165" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yuktabarad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=cdd6f4&rank_icon=github" height="165" alt="GitHub Stats"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yukta2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&text_color=cdd6f4&langs_count=6" height="165" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuktabarad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&text_color=cdd6f4&langs_count=6" height="165" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yukta2002&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=ff6b6b&currStreakLabel=00b4d8" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yuktabarad&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=ff6b6b&currStreakLabel=00b4d8" alt="GitHub Streak" />
 
 </div>
 
@@ -145,9 +145,9 @@ yukta = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yukta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yukta-barad-4939401b8)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-Yukta2002-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuktabarad)
+[![GitHub](https://img.shields.io/badge/GitHub-yuktabarad-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuktabarad)
 &nbsp;
-[![Gmail](https://img.shields.io/badge/Email-your.email@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baradyukta@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-baradyukta@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baradyukta@gmail.com)
 
 </div>
 
@@ -162,5 +162,3 @@ yukta = {
 <sub>✨ <i>"Data is the new oil — I'm here to refine it."</i> ✨</sub>
 
 </div>
-
-
