@@ -14,6 +14,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Data+Engineer+%F0%9F%9A%80;Data+Analyst+%F0%9F%93%8A;Azure+Databricks+%7C+PySpark+%7C+Delta+Lake;Turning+Raw+Data+into+Real+Insights+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
+<br/>
 
 <!-- ── PROFILE VIEWS + FOLLOWERS ─────────────────────────────── -->
 
