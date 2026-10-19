@@ -96,17 +96,6 @@ yukta = {
 
 ---
 
-<!-- ── GITHUB STATS ─────────────────────────────────────────────── -->
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yuktabarad&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=ff6b6b&currStreakLabel=00b4d8" alt="GitHub Streak" />
-
-</div>
 
 ---
 
